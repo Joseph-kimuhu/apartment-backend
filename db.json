@@ -1,0 +1,421 @@
+{
+  "residences": [
+    {
+      "id": "1",
+      "name": "Alice Mwangi",
+      "phone": "0712345678",
+      "houseNumber": "A1",
+      "employmentStatus": "Employed",
+      "paymentDay": "5th"
+    },
+    {
+      "id": "2",
+      "name": "Brian Otieno",
+      "phone": "0723456789",
+      "houseNumber": "A2",
+      "employmentStatus": "Self-employed",
+      "paymentDay": "3rd"
+    },
+    {
+      "id": "3",
+      "name": "Carol Njeri",
+      "phone": "0734567890",
+      "houseNumber": "A3",
+      "employmentStatus": "Unemployed",
+      "paymentDay": "10th"
+    },
+    {
+      "id": "4",
+      "name": "David Kamau",
+      "phone": "0745678901",
+      "houseNumber": "A4",
+      "employmentStatus": "Employed",
+      "paymentDay": "7th"
+    },
+    {
+      "id": "5",
+      "name": "Eunice Wairimu",
+      "phone": "0756789012",
+      "houseNumber": "A5",
+      "employmentStatus": "Employed",
+      "paymentDay": "1st"
+    },
+    {
+      "id": "6",
+      "name": "Felix Maina",
+      "phone": "0767890123",
+      "houseNumber": "A6",
+      "employmentStatus": "Self-employed",
+      "paymentDay": "4th"
+    },
+    {
+      "id": "7",
+      "name": "Grace Wambui",
+      "phone": "0778901234",
+      "houseNumber": "B1",
+      "employmentStatus": "Employed",
+      "paymentDay": "2nd"
+    },
+    {
+      "id": "8",
+      "name": "Henry Njoroge",
+      "phone": "0789012345",
+      "houseNumber": "B2",
+      "employmentStatus": "Student",
+      "paymentDay": "8th"
+    },
+    {
+      "id": "9",
+      "name": "Irene Achieng",
+      "phone": "0790123456",
+      "houseNumber": "B3",
+      "employmentStatus": "Self-employed",
+      "paymentDay": "6th"
+    },
+    {
+      "id": "10",
+      "name": "James Kariuki",
+      "phone": "0701234567",
+      "houseNumber": "B4",
+      "employmentStatus": "Employed",
+      "paymentDay": "5th"
+    },
+    {
+      "id": "11",
+      "name": "Keziah Naliaka",
+      "phone": "0712234567",
+      "houseNumber": "B5",
+      "employmentStatus": "Employed",
+      "paymentDay": "9th"
+    },
+    {
+      "id": "12",
+      "name": "Lawrence Ouma",
+      "phone": "0723234567",
+      "houseNumber": "C1",
+      "employmentStatus": "Unemployed",
+      "paymentDay": "12th"
+    },
+    {
+      "id": "13",
+      "name": "Mary Wanjiru",
+      "phone": "0734234567",
+      "houseNumber": "C2",
+      "employmentStatus": "Employed",
+      "paymentDay": "4th"
+    },
+    {
+      "id": "14",
+      "name": "Nelson Kiptoo",
+      "phone": "0745234567",
+      "houseNumber": "C3",
+      "employmentStatus": "Employed",
+      "paymentDay": "11th"
+    },
+    {
+      "id": "15",
+      "name": "Olivia Akinyi",
+      "phone": "0756234567",
+      "houseNumber": "C4",
+      "employmentStatus": "Self-employed",
+      "paymentDay": "5th"
+    },
+    {
+      "id": "16",
+      "name": "Peter Mwangi",
+      "phone": "0767234567",
+      "houseNumber": "C5",
+      "employmentStatus": "Employed",
+      "paymentDay": "3rd"
+    },
+    {
+      "id": "17",
+      "name": "Queenie Nduta",
+      "phone": "0778234567",
+      "houseNumber": "D1",
+      "employmentStatus": "Employed",
+      "paymentDay": "6th"
+    },
+    {
+      "id": "18",
+      "name": "Robert Ochieng",
+      "phone": "0789234567",
+      "houseNumber": "D2",
+      "employmentStatus": "Self-employed",
+      "paymentDay": "2nd"
+    },
+    {
+      "id": "19",
+      "name": "Sarah Wambua",
+      "phone": "0790234567",
+      "houseNumber": "D3",
+      "employmentStatus": "Employed",
+      "paymentDay": "8th"
+    },
+    {
+      "id": "20",
+      "name": "Thomas Njoroge",
+      "phone": "0701231234",
+      "houseNumber": "D4",
+      "employmentStatus": "Employed",
+      "paymentDay": "5th"
+    },
+    {
+      "id": "21",
+      "name": "Ursula Mumbi",
+      "phone": "0712231234",
+      "houseNumber": "D5",
+      "employmentStatus": "Unemployed",
+      "paymentDay": "10th"
+    },
+    {
+      "id": "22",
+      "name": "Victor Otieno",
+      "phone": "0723231234",
+      "houseNumber": "E1",
+      "employmentStatus": "Self-employed",
+      "paymentDay": "7th"
+    },
+    {
+      "id": "23",
+      "name": "Winnie Mwende",
+      "phone": "0734231234",
+      "houseNumber": "E2",
+      "employmentStatus": "Employed",
+      "paymentDay": "4th"
+    },
+    {
+      "id": "24",
+      "name": "Xavier Kiprotich",
+      "phone": "0745231234",
+      "houseNumber": "E3",
+      "employmentStatus": "Student",
+      "paymentDay": "3rd"
+    },
+    {
+      "id": "25",
+      "name": "Yvonne Njeri",
+      "phone": "0756231234",
+      "houseNumber": "E4",
+      "employmentStatus": "Employed",
+      "paymentDay": "1st"
+    },
+    {
+      "id": "26",
+      "name": "Zachary Kibet",
+      "phone": "0767231234",
+      "houseNumber": "E5",
+      "employmentStatus": "Employed",
+      "paymentDay": "6th"
+    },
+    {
+      "id": "27",
+      "name": "Aaron Chebet",
+      "phone": "0778231234",
+      "houseNumber": "F1",
+      "employmentStatus": "Employed",
+      "paymentDay": "9th"
+    },
+    {
+      "id": "28",
+      "name": "Beatrice Atieno",
+      "phone": "0789231234",
+      "houseNumber": "F2",
+      "employmentStatus": "Employed",
+      "paymentDay": "8th"
+    },
+    {
+      "id": "29",
+      "name": "Charles Mwangi",
+      "phone": "0790231234",
+      "houseNumber": "F3",
+      "employmentStatus": "Self-employed",
+      "paymentDay": "10th"
+    },
+    {
+      "id": "30",
+      "name": "Diana Wairimu",
+      "phone": "0701222345",
+      "houseNumber": "F4",
+      "employmentStatus": "Student",
+      "paymentDay": "12th"
+    },
+    {
+      "id": "31",
+      "name": "Elijah Kiprono",
+      "phone": "0712222345",
+      "houseNumber": "F5",
+      "employmentStatus": "Employed",
+      "paymentDay": "5th"
+    },
+    {
+      "id": "32",
+      "name": "Faith Naliaka",
+      "phone": "0723222345",
+      "houseNumber": "G1",
+      "employmentStatus": "Employed",
+      "paymentDay": "2nd"
+    },
+    {
+      "id": "33",
+      "name": "George Ouma",
+      "phone": "0734222345",
+      "houseNumber": "G2",
+      "employmentStatus": "Self-employed",
+      "paymentDay": "9th"
+    },
+    {
+      "id": "34",
+      "name": "Hannah Wanjiku",
+      "phone": "0745222345",
+      "houseNumber": "G3",
+      "employmentStatus": "Unemployed",
+      "paymentDay": "10th"
+    },
+    {
+      "id": "35",
+      "name": "Ian Kimani",
+      "phone": "0756222345",
+      "houseNumber": "G4",
+      "employmentStatus": "Employed",
+      "paymentDay": "6th"
+    },
+    {
+      "id": "36",
+      "name": "Janet Auma",
+      "phone": "0767222345",
+      "houseNumber": "G5",
+      "employmentStatus": "Self-employed",
+      "paymentDay": "5th"
+    },
+    {
+      "id": "37",
+      "name": "Kevin Omondi",
+      "phone": "0778222345",
+      "houseNumber": "H1",
+      "employmentStatus": "Employed",
+      "paymentDay": "3rd"
+    },
+    {
+      "id": "38",
+      "name": "Lilian Wairimu",
+      "phone": "0789222345",
+      "houseNumber": "H2",
+      "employmentStatus": "Unemployed",
+      "paymentDay": "8th"
+    },
+    {
+      "id": "39",
+      "name": "Martin Kiptoo",
+      "phone": "0790222345",
+      "houseNumber": "H3",
+      "employmentStatus": "Employed",
+      "paymentDay": "1st"
+    },
+    {
+      "id": "40",
+      "name": "Naomi Nyambura",
+      "phone": "0701333456",
+      "houseNumber": "H4",
+      "employmentStatus": "Self-employed",
+      "paymentDay": "4th"
+    },
+    {
+      "id": "41",
+      "name": "Oscar Odhiambo",
+      "phone": "0712333456",
+      "houseNumber": "H5",
+      "employmentStatus": "Employed",
+      "paymentDay": "2nd"
+    },
+    {
+      "id": "42",
+      "name": "Patricia Chepkemoi",
+      "phone": "0723333456",
+      "houseNumber": "I1",
+      "employmentStatus": "Employed",
+      "paymentDay": "6th"
+    },
+    {
+      "id": "43",
+      "name": "Quincy Barasa",
+      "phone": "0734333456",
+      "houseNumber": "I2",
+      "employmentStatus": "Unemployed",
+      "paymentDay": "7th"
+    },
+    {
+      "id": "44",
+      "name": "Ruth Njoki",
+      "phone": "0745333456",
+      "houseNumber": "I3",
+      "employmentStatus": "Self-employed",
+      "paymentDay": "8th"
+    },
+    {
+      "id": "45",
+      "name": "Samuel Kipkorir",
+      "phone": "0756333456",
+      "houseNumber": "I4",
+      "employmentStatus": "Employed",
+      "paymentDay": "9th"
+    },
+    {
+      "id": "46",
+      "name": "Terry Wambui",
+      "phone": "0767333456",
+      "houseNumber": "I5",
+      "employmentStatus": "Employed",
+      "paymentDay": "5th"
+    },
+    {
+      "id": "47",
+      "name": "Umar Ochieng",
+      "phone": "0778333456",
+      "houseNumber": "J1",
+      "employmentStatus": "Student",
+      "paymentDay": "2nd"
+    },
+    {
+      "id": "48",
+      "name": "Vera Achieng",
+      "phone": "0789333456",
+      "houseNumber": "J2",
+      "employmentStatus": "Employed",
+      "paymentDay": "3rd"
+    },
+    {
+      "id": "49",
+      "name": "Walter Kamau",
+      "phone": "0790333456",
+      "houseNumber": "J3",
+      "employmentStatus": "Employed",
+      "paymentDay": "1st"
+    },
+    {
+      "id": "50",
+      "name": "Yusuf Kiprotich",
+      "phone": "0701444567",
+      "houseNumber": "J4",
+      "employmentStatus": "Self-employed",
+      "paymentDay": "6th"
+    },
+    {
+      "id": "e5fc",
+      "name": "Fatma Masoud",
+      "phone": "0762389916",
+      "houseNumber": "f2",
+      "employmentStatus": "self-employed",
+      "paymentDay": "10th"
+    },
+    {
+      "id": "6fcf",
+      "name": "samuel chai",
+      "phone": "0762389116",
+      "houseNumber": "A7",
+      "employmentStatus": "self employed",
+      "paymentDay": "7th",
+      "isVacant": false
+    }
+  ]
+}
